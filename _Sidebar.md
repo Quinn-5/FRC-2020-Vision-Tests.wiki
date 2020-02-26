@@ -1,4 +1,4 @@
 ### Vision
-* [Contents](github.com)
+* [Contents](Contents)
 * [Prerequisites](Prerequisites)
-* [Setting up the Environment](github.com)
+* [Setting up the Environment](Setting-Up-the-Environment)
