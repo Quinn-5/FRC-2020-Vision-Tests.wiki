@@ -1,4 +1,4 @@
 ### Vision
-Contents  
-Prerequisites  
-Setting up the Environment  
+* Contents
+* Prerequisites
+* Setting up the Environment
